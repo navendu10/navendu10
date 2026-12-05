@@ -1,4 +1,4 @@
-# Hi, I'm Your Navendu 👋
+# Hi, I'm Navendu 👋
 
 📍 Bengaluru, India
 
