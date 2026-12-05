@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Your Navendu 👋
 
-<!--
-**navendu10/navendu10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📍 Bengaluru, India
 
-Here are some ideas to get you started:
+**AI/ML • Generative AI • Data • Cloud • Delivery**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Focus areas
+- 🤖 **AI/ML:** building and applying machine learning solutions
+- ✨ **Generative AI:** exploring LLM-powered applications
+- 📊 **Data:** turning data into useful insights
+- ☁️ **Cloud:** designing scalable solutions
+- 🚀 **Delivery:** taking ideas through to working outcomes
+
+## Connect
+www.linkedin.com/in/navendu-vyas
